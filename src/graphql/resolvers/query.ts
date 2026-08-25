@@ -9,6 +9,7 @@ interface DocumentsArgs {
 }
 
 export const queryResolvers = {
+      health: () => "ok",
   collections: async () => {
     return prisma.collection.findMany({
       orderBy: { createdAt: "desc" },
